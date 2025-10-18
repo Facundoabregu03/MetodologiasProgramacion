@@ -1,0 +1,30 @@
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Practica1\Practica1\obj\Debug\Practica1.csprojResolveAssemblyReference.cache
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Practica1\Practica1\bin\Debug\Practica1.exe
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Practica1\Practica1\bin\Debug\Practica1.pdb
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Practica1\Practica1\obj\Debug\Practica1.exe
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Practica1\Practica1\obj\Debug\Practica1.pdb
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Practica2\Practica1\obj\Debug\Practica1.csprojResolveAssemblyReference.cache
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Practica2\Practica1\obj\Debug\Practica1.exe
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Practica2\Practica1\obj\Debug\Practica1.pdb
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Practica2\Practica1\bin\Debug\Practica1.exe
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Practica2\Practica1\bin\Debug\Practica1.pdb
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Practica3\Practica1\obj\Debug\Practica1.csprojResolveAssemblyReference.cache
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Practica3\Practica1\obj\Debug\Practica1.exe
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Practica3\Practica1\obj\Debug\Practica1.pdb
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Practica3\Practica1\bin\Debug\Practica1.exe
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Practica3\Practica1\bin\Debug\Practica1.pdb
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Metodologias\Practica3 - copia\Practica1\bin\Debug\Practica1.exe
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Metodologias\Practica3 - copia\Practica1\bin\Debug\Practica1.pdb
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Metodologias\Practica3 - copia\Practica1\obj\Debug\Practica1.csprojResolveAssemblyReference.cache
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Metodologias\Practica3 - copia\Practica1\obj\Debug\Practica1.exe
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Metodologias\Practica3 - copia\Practica1\obj\Debug\Practica1.pdb
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Metodologias\Practica4\Practica1\bin\Debug\Practica1.exe
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Metodologias\Practica4\Practica1\bin\Debug\Practica1.pdb
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Metodologias\Practica4\Practica1\obj\Debug\Practica1.csprojResolveAssemblyReference.cache
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Metodologias\Practica4\Practica1\obj\Debug\Practica1.exe
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Metodologias\Practica4\Practica1\obj\Debug\Practica1.pdb
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Metodologias\Practica5\Practica1\obj\Debug\Practica1.csprojResolveAssemblyReference.cache
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Metodologias\Practica5\Practica1\obj\Debug\Practica1.exe
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Metodologias\Practica5\Practica1\bin\Debug\Practica1.exe
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Metodologias\Practica5\Practica1\bin\Debug\Practica1.pdb
+C:\Users\Noxi-PC\Documents\SharpDevelop Projects\Metodologias\Practica5\Practica1\obj\Debug\Practica1.pdb
